@@ -30,10 +30,10 @@ export function BuffModal({ choices, waveNumber, onSelect }: BuffModalProps) {
             Wave {waveNumber} · Event Draft
           </div>
           <h2 className="text-xl sm:text-2xl font-black text-neutral-900 uppercase">
-            Choose One Event Card
+            Choose your Surprise ;!
           </h2>
           <p className="text-xs text-neutral-600">
-            Every card applies both the Friendly (top) and Gray Slime (bottom) events.
+            Buff on the top, debuff on the bottom
           </p>
         </div>
 
