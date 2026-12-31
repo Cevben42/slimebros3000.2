@@ -27,14 +27,11 @@ export function BuffModal({ choices, waveNumber, onSelect }: BuffModalProps) {
       <div className="w-full max-w-5xl border-2 border-neutral-900 bg-[#f6f7f2] p-4 sm:p-6 shadow-[6px_6px_0px_0px_#18181b]">
         <div className="mb-4 text-center">
           <div className="text-[11px] font-bold uppercase tracking-widest text-neutral-600">
-            Wave {waveNumber} · Event Draft
+            Wave {waveNumber}
           </div>
           <h2 className="text-xl sm:text-2xl font-black text-neutral-900 uppercase">
-            Choose your Surprise ;!
+            Choose your Surprise!!!
           </h2>
-          <p className="text-xs text-neutral-600">
-            Buff on the top, debuff on the bottom
-          </p>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
@@ -50,16 +47,15 @@ export function BuffModal({ choices, waveNumber, onSelect }: BuffModalProps) {
                 {/* Rarity header */}
                 <div className="flex items-center justify-between border-b-2 border-neutral-900 bg-neutral-100 px-3 py-1.5 text-[10px] font-bold uppercase">
                   <span className={`px-1.5 py-0.5 ${style.badge}`}>
-                    {card.rarity} · {card.score} pt{card.score > 1 ? 's' : ''}
+                    {card.rarity}
                   </span>
-                  <span className="text-neutral-600">Up + Down</span>
                 </div>
 
                 {/* Top Half: Friendly (UP) Event */}
                 <div className="flex flex-1 flex-col justify-between border-b-2 border-neutral-900 bg-emerald-50/75 p-3">
                   <div>
                     <div className="text-[10px] font-black uppercase tracking-wider text-emerald-800">
-                      ▲ Friendly Event
+                      For you
                     </div>
                     <div className="mt-0.5 text-sm sm:text-base font-black text-emerald-950">
                       {card.up.name}
@@ -78,7 +74,7 @@ export function BuffModal({ choices, waveNumber, onSelect }: BuffModalProps) {
                 <div className="flex flex-1 flex-col justify-between bg-red-50/80 p-3">
                   <div>
                     <div className="text-[10px] font-black uppercase tracking-wider text-red-800">
-                      ▼ Unfriendly Event
+                      For THEM
                     </div>
                     <div className="mt-0.5 text-sm sm:text-base font-black text-red-950">
                       {card.down.name}
